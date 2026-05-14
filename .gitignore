@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.python-version
+data/*.wav
+data/*.mov
+data/frames/
+out/
+.DS_Store

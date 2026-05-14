@@ -1,0 +1,20 @@
+[project]
+name = "tab-from-video"
+version = "0.1.0"
+description = "Extract guitar tab from a video by combining audio transcription with visual hand-position"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "basic-pitch>=0.4.0",
+    "numpy",
+    "pretty_midi",
+    "mediapipe>=0.10",
+    "opencv-python>=4.8",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
